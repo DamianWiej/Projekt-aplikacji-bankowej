@@ -29,7 +29,7 @@ class Karta_Kredytowa
         this.Numer_Karty = Generacja_Numeru_Karty();
         this.Limit_Kredytowy = Limit_Kredytowy;
         this.Zadłużenie = 0;
-        this.Operacje_Na_Dzień = 6;
+        this.Operacje_Na_Dzień = 116;
         this.Wykonane_Operacje = 0;
     }
     
