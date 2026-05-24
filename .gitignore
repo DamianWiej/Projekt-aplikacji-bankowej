@@ -1,0 +1,6 @@
+# Folder wyjściowy kompilacji (pliki .exe, .dll, itp.)
+bin/
+obj/
+
+# Konfiguracja VS Code (opcjonalnie, ale warto)
+.vscode/
